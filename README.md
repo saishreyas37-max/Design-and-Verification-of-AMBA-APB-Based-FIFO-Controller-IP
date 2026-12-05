@@ -28,7 +28,9 @@ The project involves designing and verifying a FIFO controller IP to ensure reli
 
 Authors
 
-ECE Final Year Project Team
+* Navya N M
+* Prajwal M
+* Sai Shreyas S
 
 Note
 
