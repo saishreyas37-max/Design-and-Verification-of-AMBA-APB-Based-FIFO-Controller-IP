@@ -1,4 +1,4 @@
-Design and Verification of AMBA-Based FIFO Controller IP
+Design and Verification of AMBA APB Based FIFO Controller IP
 
 Project Overview
 
