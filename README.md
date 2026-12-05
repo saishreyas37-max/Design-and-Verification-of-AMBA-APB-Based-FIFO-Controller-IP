@@ -33,3 +33,14 @@ ECE Final Year Project Team
 Note
 
 This repository contains project documentation and related design and verification materials.
+
+Overall Simulation Waveform
+
+The following waveform represents the overall simulation of the AMBA APB-Based FIFO Controller IP.
+
+It illustrates the interaction of the APB interface and FIFO controller signals during simulation.
+
+
+
+
+
